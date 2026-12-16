@@ -1,0 +1,22 @@
+.price-list {
+  padding: 100px 0;
+  background: var(--off-white);
+}
+
+.price-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .price-list-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .price-list-grid {
+    grid-template-columns: 1fr;
+  }
+}
