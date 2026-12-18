@@ -3,5 +3,5 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Adiyogi_/',
+  base: process.env.NODE_ENV === 'production' ? '/Adiyogi_/' : '/',
 })
